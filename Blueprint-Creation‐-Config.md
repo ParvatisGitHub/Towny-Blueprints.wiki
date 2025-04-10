@@ -20,7 +20,7 @@ For required blocks, mobs, biomes, see [`Required Settings`](https://github.com/
       z: 8
     townyblueprints.blueprint.example"
 # Additional Settings
-Some more settings you have for the blueprint are description, display_material, type, max per town, and required town level.
+Some more settings you have for the blueprint are description, display_material, type, max per town, required town level, and load.
 
 Description really is just a flavor text players see when they look at the blueprint in the list gui.
 
@@ -29,6 +29,8 @@ The display material setting lets you choose what in game block or item is show 
 The type setting lets you categorize blueprints for ease of handling. You can set per type restrictions in the config and even set per type icons to be shown on webmaps if enabled in the config.
 
 Max per town and required town level are both pretty straight forward, all they do is limit either how many you can place in a town or requires your town to reach a minimum town level first before you can start placing this blueprint
+
+Load is an optional setting but this can add a layer of complexity to blueprint management by forcing players to think about what kind of development path they want their town to focus on and planning out their expansion. Each town has a max load set by the config which goes up with town level, and each blueprint takes up a certain amount of that space. So that once youve placed enough blueprints you cant place down any more if you would exceed your town load.
     
     **EXAMPLE**
     description: "This is an example text"
@@ -36,6 +38,7 @@ Max per town and required town level are both pretty straight forward, all they 
     display_material: PAPER
     max_per_town: 5
     required_town_level: 2
+    build_load: 15
 # Required Settings
 ### Blocks
 This setting is a list of required blocks and the required amounts.
