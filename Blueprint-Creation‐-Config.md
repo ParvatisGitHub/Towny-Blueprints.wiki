@@ -170,7 +170,8 @@ Conversely, if you want lumberyards to be cheaper to maintain, you could set the
     shared_upkeep: true
     upkeep_multiplier: 0.8
 # Example Blueprints
-Town Hall    
+Town Hall
+    
     # Town Hall Blueprint
     name: "Town Hall"
     description: "The Town Center"
@@ -196,6 +197,7 @@ Town Hall
 
 
 Potato Farm
+
     # Farm Blueprint
     name: "Potato Farm"
     description: "A Simple Potatofarm"
@@ -236,6 +238,7 @@ Potato Farm
     upkeep_multiplier: 0.8
 
 Sawmill
+
     # Lumbermill Blueprint Example
     name: "Sawmill"
     description: "A sawmill that requires oak logs to operate"
